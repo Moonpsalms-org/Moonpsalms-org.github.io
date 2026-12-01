@@ -875,12 +875,12 @@ function initBannerSlider() {
   prevBtn.addEventListener('click', prevSlide);
 
   // 自动轮播
-  let interval = setInterval(nextSlide, 2200);
+  let interval = setInterval(nextSlide, 2500);
 
   // 鼠标悬停暂停轮播
   slider.addEventListener('mouseenter', () => clearInterval(interval));
   slider.addEventListener('mouseleave', () => {
-    interval = setInterval(nextSlide, 2200);
+    interval = setInterval(nextSlide, 2500);
   });
 }
 
